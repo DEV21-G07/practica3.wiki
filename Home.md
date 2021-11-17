@@ -20,6 +20,8 @@ Para empezar tuve que pensar en 2 cosas: los menús y el entorno. Ya que he teni
 
 Después tendría que intentar de agregar el paquete del "spruce forest" al GitHub sin problemas, para que no tendría que volver a usar Google Drive. 
 
+Ademas, despues del feedback de la practica 1, hay algunas cosas para mejorar, lo que podemos hacer al fin.
+
 #### Estética 
 El "spruce forest" tiene dos tipos de árboles: para el verano y para el invierno. Por eso tenía que decidir si me gustaría que el juego se encuentre en el invierno o en el verano/otoño. Elegí el entorno de invierno porque eso le da un poco más de misterio al castillo y las montañas.
 
