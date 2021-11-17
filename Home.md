@@ -26,58 +26,33 @@ A veces hay que haber trampas como objetos un poco escondidos, o pequeñas salas
 
 ## Produccion
 
-#### Los AI robots (Oct 15)
-En este paso, hice el "EnemyController" y el "EnemyCharacter", seguí este tutorial: https://www.vikram.codes/blog/ai/01-basic-navigation. En este momento puedo poner un EnemyCharacter en el mundo, poner unos TargetPoints y el enemigo ira al azar a los TargetPoints.
+**Fri 29 Oct - feature: add initial menu, play and exit options**: Cuando el jugador abre el juego, ve un menu inicial con las opciones para jugar, configurar, o salir. En este commit solo implementé la opcion para jugar y salir.
 
-Para hacer que el robot sigue el jugador, seguí más partes del tutorial. Pero, en vez de usar la manera de detectar un enemigo del tutorial, usé el "AI Perception", que es menos complicado, ya que es una herramienta incorporada en UE4. También no tenía que implementar el "it behaviour" del tutorial.
+**Fri 29 Oct - feature: pause menu**: El menu de pausa es igual al menu inicial. Solo el boton de "jugar" cambiara a "seguir jugando" y habra un texto diciendo que el juego esta pausado.
 
-Esto también se podría implementar con un "behavior tree", que puede resultar más limpio, pero a mí no me pareció necesario (aunque sería bien ya haberlo hecho para el futuro cuando hay situaciones más complicadas).
+**Sun 31 Oct - feature: add start of configuration menu**: He empezado con el menu de configuracion, que en este commit solo tiene la opcion de cambiar la resolucion (hay 4 opciones).
 
-#### Perder vidas y balas (Oct 16)
-Cuando el robot toca el jugador, pierde una vida, después sigue dañando al jugador cada x segundos. Lo hice con un CollisionBox que es un poco más grande que lo del enemigo, para hacerlo un poco más difícil para el jugador. También puse un delay en el jugador para que cada x segundos el player recupera una vida si no tiene todas sus vidas.
+**Sun 31 Oct - feature: add end menu**: Cuando el jugador obtiene el oro, el juego se acaba y el jugador puede ver un menu que le da la opcion de salir, o jugar otra vez.
 
-Para mostrar que el jugador está perdiendo vida, hice que su visión tiene que volverse más oscuro, como se va a perder conciencia. Eso lo hice con la cámara del jugador, cada vez que las vidas del jugador cambian, hay una función en la cámara que cambia la visión dependiendo de las vidas del jugador. La cámara pone su ColorTint más oscuro, hasta que sea negro si se muere el jugador.
+**Wed 3 Nov - feature: add timer, start landscape**: Este es el empiezo del HUD, en donde el jugador puede ver cuanto tiempo le queda de una habilidad. Por eso, tuve que cambiar el codigo del jugador cuando toca una pocima. En la practica 1, lo hice con un delay. Pero ahora necesito algo que puede actualizar el tiempo que le queda al jugador. Por eso, uso un Timer de UE4, que cada x segundos va actualizando un percentaje, que se necesita para el progress bar. En este commit también empezé a jugar un poco con el landscape y los textures.
 
-Para las balas es muy simple: deja de lanzar balas si el jugador ya no tiene munición.
+**Thu 4 Nov - feature: automatic landscape**: Para darle un poco mas de realidad a las montanas y para no tener que hacerlo todo con la mano, hice que solo hay snow/grass en partes que no tienen demasiada inclinacion (como en el mundo real).
 
-#### Recoger objetos (Oct 16)
-Munición: Para esto hice un BluePrint que se ve como munición, en tocarlo, la munición del jugador sube.
+**Fri Nov 5 - feature: realistic mountains**: Por el momento las montanas se ven un poco fluido, no como montanas deberian verse. Con la herramienta "erosion" pude hacer que se ve un poco mas realista.
 
-Chips: Recoger un chip tiene que incrementar la cantidad de chips que tiene el player. Al fin del juego tiene que tener todos los chips que hay.
+**Fri Nov 5 - fix: adjust HUD code**: Hay dos "timers", uno para correr y uno para saltar. Aun tuve que implementar lo de correr, y ademas cambie la repeticion de 1 segundo a 0,x segundos para que el progress bar va bajandose sin saltos.
 
-Tarjetas de entrada: Esto también tiene que incrementar la cantidad de las tarjetas.
+**Fri Nov 5 - package: add spruce forest**: Anadir el "spruce forest" usando git LFS para ficheros grandes.
 
-Había algunos problemas con recoger los objetos, así que tenía que añadir collisionBoxes que son más grandes que los objetos para que seguramente el jugador puede recogerlo. 
+**Nov 8 - feature: start foliage**: Empezar a poner los arboles por el tereno. Aqui empeze
 
-#### Destruir objetos (Oct 16)
-Esto se puede separar en dos fases: destruir los robots y destruir los spawners.
+**Nov 9 - feature: add to landscape, add blocking volumes**:
 
-Para destruir el robot, el tiene que reaccionar cuando le toca una bala del jugador, los robots normales tienen 3 vidas. Cuando ya no tiene vidas el robot se destruye.
-Para destruir el spawner, funciona igual: el spawner tiene que tomar daño cuando le toca una bala del jugador. 
+**Wed Nov 10 - fix: restructure files in folders**:
 
-#### Tarjetas de entradas: Puertas y spawners (Oct 17)
-Tuve que implementar puertas que solo se abren si el jugador tiene (por lo menos) una tarjeta de entrada. Esto es necesario para hacer que el jugador solo puede avanzar cuando tiene una tarjeta de entrada. Cuando el jugador se acerca a la puerta, diminuye la cantidad de tarjetas que tiene el jugador.
+**Wed Nov 10 - fix: restructure levelmap assets**:
 
-También el spawner tiene que reaccionar en el momento que el jugador recoge una tarjeta. Cuando el jugador recoge una tarjeta, llama una función del carácter que al fin llama un "Event Dispatcher". Hice un event binding en el spawner, para que cuando el jugador recoge una tarjeta, el delay entro el poner de los robots en el mundo será menos.
-
-Primero puse el "event dispatcher" en el game mode, pero al fin me di cuenta que eso no es necesario, y puede estar en el código del carácter.
-
-#### Comunicación entre los robots (Oct 17)
-Esto al principio era un poco más complicado, porque no sabía cuál era la mejor manera de hacerlo. Al fin, esta lógica decidí de ponerla en el spawner, todos los robots del mismo spawner se pueden avisar entre ellos. El spawner tiene una lista de los robots, el robot tiene una referencia del spawner, cuando el robot ve el jugador, le avisa al spawner, quien le avisa a los demás robots.
-
-Con el código principal, había errores cuando un spawner o un robot del spawner está destruido. Porque en ambos casos intentan de llamar a funciones de un objeto que ya no existe. Cuando un robot está destruido, tiene que borrarse de la lista de robots del spawner. 
-
-Cuando un spawner está destruido, robots ya no pueden llamar otros robots. Esto es un "side effect" de la manera que usé yo para comunicarse entre los robots. Pero al fin, me parece bien y realista.
-
-#### Agregar más salas y el fin (Oct 19-20)
-A acabar todo el código necesario para hacer el proyecto, pude empezar con añadir más salas y partes del mapa. Esto no era mucho programar, si no utilizar el interface de ue4 para copiar y pegar partes del mapa para hacer más salas.
-
-Al final del juego también implementé una puerta que solo se abre cuando el jugador ha recogido todos los chips.
-
-Las salas y sus pruebas realizadas se encuentra en https://github.com/DEV21-G07/practica2/wiki/Las-pruebas en "El juego".
-
-## Postproducción (Oct 20)
-Empece a jugar el juego algunas veces para saber si hay algo demasiado fácil o difícil. Además había unos errores pequeños que tuve que resolver cuando estaba haciendo el testing.
+**Wed Nov 10: fix: make lighting dynamic, fix widget layouts**:
 
 ----
 
