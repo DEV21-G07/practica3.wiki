@@ -1,10 +1,10 @@
 # El proyecto
 
-El juego existe de un mundo virtual, lo cual debería verse como una fabrica de robots. En ese mundo, el jugador tiene que colectar algunos chips que contienen información sobre la fabrica, y llegar al fin para extraer esa información.
+Esta práctica empieza con la primera práctica que hicimos en el curso de "desarrollo de videojuegos". Así que tiene el mismo mundo y las mismas pruebas: el jugador tiene que cruzar el agua saltando sobre troncos, escalar un castillo y al fin encontrar el lingote de oro. 
 
-Para llegar al fin, el jugador tiene que recoger tarjetas que le dan entrada a diferentes partes de la fabrica, donde tiene que buscar los chips. Pero mientras está navegándose por la fabrica, el jugador va a encontrarse con robots que le quieren parar y matar.  Los robots perseguirán al jugador si lo pueden ver, si no siguen su camino a puntos fijos y a veces aleatorios (depende del tipo de enemigo - en mi juego hay dos tipos, lo que se explica en https://github.com/DEV21-G07/practica2/wiki/Las-pruebas en la parte sobre "Los enemigos").
+Lo que tenemos que hacer ahora, es añadir algunos menús y hacer que el mundo se ve más real usando las herramientas de landscape y foliage, y usando paquetes que contienen cosas como árboles, etc. 
 
-El jugador puede disparar al robot para defenderse (pero lo mejor es evitarlos) y puede destruir los spawners de los robots para qué dejan de aparecer en el mundo. Disparando va perdiendo balas, por eso hay paquetes de munición que se puede recoger para tener más balas. Los robots también pueden dañar al jugador, quitándose las vidas. Después de un tiempo esas vidas se recuperan.
+Para los menús, necesitamos un menú inicial en donde el jugador ya puede ver el entorno natural. Ahí el jugador puede elegir de empezar con el juego, ir al menú de configuración o salir. También hay un menú de pausa y un menú final. El juego también necesita un HUD donde el jugador, en este caso, puede ver el tiempo total que ya está jugando, y cuando tiene habilidades mejoradas, cuanto tiempo le queda de usarlos.
 
 ----
 
