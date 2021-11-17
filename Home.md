@@ -52,6 +52,8 @@ El "spruce forest" tiene dos tipos de árboles: para el verano y para el inviern
 
 **Wed Nov 10: fix: make lighting dynamic, fix widget layouts**:
 
+
+
 ----
 
 # Diseño del juego 
