@@ -1,3 +1,5 @@
+Enlace al .exe (comprimido): https://drive.google.com/file/d/1YTaR9Hd2ZyQcODYSAC7G2rMviVGHEVyR/view?usp=sharing
+
 # El proyecto
 
 Esta práctica empieza con la primera práctica que hicimos en el curso de "desarrollo de videojuegos". Así que tiene el mismo mundo y las mismas pruebas: el jugador tiene que cruzar el agua saltando sobre troncos, escalar un castillo y al fin encontrar el lingote de oro. 
@@ -24,33 +26,39 @@ El "spruce forest" tiene dos tipos de árboles: para el verano y para el inviern
 
 ## Producción
 
-**Fri 29 Oct - feature: add initial menu, play and exit options**: Cuando el jugador abre el juego, ve un menu inicial con las opciones para jugar, configurar, o salir. En este commit solo implementé la opcion para jugar y salir.
+#### Los menus (Oct 29) 
 
-**Fri 29 Oct - feature: pause menu**: El menu de pausa es igual al menu inicial. Solo el boton de "jugar" cambiara a "seguir jugando" y habra un texto diciendo que el juego esta pausado.
+Cuando el jugador abre el juego, ve un menu inicial con las opciones para jugar, configurar, o salir. 
 
-**Sun 31 Oct - feature: add start of configuration menu**: He empezado con el menu de configuracion, que en este commit solo tiene la opcion de cambiar la resolucion (hay 4 opciones).
+El menu de pausa es igual al menu inicial. Solo el boton de "jugar" cambiara a "seguir jugando" y habra un texto diciendo que el juego esta pausado.
 
-**Sun 31 Oct - feature: add end menu**: Cuando el jugador obtiene el oro, el juego se acaba y el jugador puede ver un menu que le da la opcion de salir, o jugar otra vez.
+He empezado con el menu de configuracion, que en este commit solo tiene la opcion de cambiar la resolucion (hay 4 opciones).
 
-**Wed 3 Nov - feature: add timer, start landscape**: Este es el empiezo del HUD, en donde el jugador puede ver cuanto tiempo le queda de una habilidad. Por eso, tuve que cambiar el codigo del jugador cuando toca una pocima. En la practica 1, lo hice con un delay. Pero ahora necesito algo que puede actualizar el tiempo que le queda al jugador. Por eso, uso un Timer de UE4, que cada x segundos va actualizando un percentaje, que se necesita para el progress bar. En este commit también empezé a jugar un poco con el landscape y los textures.
+Cuando el jugador obtiene el oro, el juego se acaba y el jugador puede ver un menu que le da la opcion de salir, o jugar otra vez.
 
-**Thu 4 Nov - feature: automatic landscape**: Para darle un poco mas de realidad a las montanas y para no tener que hacerlo todo con la mano, hice que solo hay snow/grass en partes que no tienen demasiada inclinacion (como en el mundo real).
+#### El HUD (Nov 3)
+Este es el empiezo del HUD, en donde el jugador puede ver cuanto tiempo le queda de una habilidad. Por eso, tuve que cambiar el codigo del jugador cuando toca una pocima. En la practica 1, lo hice con un delay. Pero ahora necesito algo que puede actualizar el tiempo que le queda al jugador. Por eso, uso un Timer de UE4, que cada x segundos va actualizando un percentaje, que se necesita para el progress bar. 
 
-**Fri Nov 5 - feature: realistic mountains**: Por el momento las montanas se ven un poco fluido, no como montanas deberian verse. Con la herramienta "erosion" pude hacer que se ve un poco mas realista.
+HUD fix: Hay dos "timers", uno para correr y uno para saltar. Aun tuve que implementar lo de correr, y ademas cambie la repeticion de 1 segundo a 0,x segundos para que el progress bar va bajandose sin saltos.
 
-**Fri Nov 5 - fix: adjust HUD code**: Hay dos "timers", uno para correr y uno para saltar. Aun tuve que implementar lo de correr, y ademas cambie la repeticion de 1 segundo a 0,x segundos para que el progress bar va bajandose sin saltos.
 
-**Fri Nov 5 - package: add spruce forest**: Anadir el "spruce forest" usando git LFS para ficheros grandes.
+#### Un entorno natural - landscape (Nov 4)
+Para darle un poco mas de realidad a las montanas y para no tener que hacerlo todo con la mano, hice que solo hay snow/grass en partes que no tienen demasiada inclinacion (como en el mundo real).
 
-**Nov 8 - feature: start foliage**: Empezar a poner los arboles por el tereno. Aqui empeze
+Por el momento las montanas se ven un poco fluido, no como montanas deberian verse. Con la herramienta "erosion" pude hacer que se ve un poco mas realista.
 
-**Nov 9 - feature: add to landscape, add blocking volumes**:
+#### Un entorno natural - foliage (Nov 5)
+Anadir el "spruce forest" usando git LFS para ficheros grandes.
 
-**Wed Nov 10 - fix: restructure files in folders**:
+Empezar a poner los arboles por el tereno. Aqui empeze
 
-**Wed Nov 10 - fix: restructure levelmap assets**:
+add to landscape, add blocking volumes
 
-**Wed Nov 10: fix: make lighting dynamic, fix widget layouts**:
+make lighting dynamic
+
+#### Mejorar la practica 1
+restructure files in folders
+restructure levelmap assets
 
 
 
