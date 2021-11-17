@@ -4,27 +4,25 @@ Esta práctica empieza con la primera práctica que hicimos en el curso de "desa
 
 Lo que tenemos que hacer ahora, es añadir algunos menús y hacer que el mundo se ve más real usando las herramientas de landscape y foliage, y usando paquetes que contienen cosas como árboles, etc. 
 
-Para los menús, necesitamos un menú inicial en donde el jugador ya puede ver el entorno natural. Ahí el jugador puede elegir de empezar con el juego, ir al menú de configuración o salir. También hay un menú de pausa y un menú final. El juego también necesita un HUD donde el jugador, en este caso, puede ver el tiempo total que ya está jugando, y cuando tiene habilidades mejoradas, cuanto tiempo le queda de usarlos.
+Para los menús, necesitamos un menú inicial en donde el jugador ya puede ver el entorno natural. Ahí el jugador puede elegir de empezar con el juego, ir al menú de configuración o salir. También hay un menú de pausa y un menú final. El juego también necesita un HUD donde el jugador, en este caso, puede ver el tiempo total que ya está jugando, y cuando tiene habilidades mejoradas, cuanto tiempo le queda de utilizarlos.
 
 ----
 
 # Proceso
 
-## Preproducción (Oct 14)
-
-#### Estética 
-Primero había que decidir para usar el sci-fi pack  (https://www.unrealengine.com/marketplace/en-US/product/modular-scifi-season-2-starter-bundle) o crear el mundo desde cero. Utilizar el mundo ya hecho podría resultar más difícil, ya que hay muchos detalles y extender ese mundo con muchos detalles podría tomar más tiempo. Pero si pensamos en la estética, seguramente será mejor con el mundo sci-fi, lo que hará el mundo parecer a la realidad más que si yo hubiera hecho el escenario. 
+## Preproducción (Oct 29)
 
 #### Planificación
-Habrá que averiguar como hacer los AIs. Por eso también hay que investigar como funcionan los Nav Meshes.
 
-Después de eso, iré haciendo todos los objetos que se necesita para la jugabilidad del juego, antes de preocuparme con como se va a ver el mapa. 
+Para empezar tuve que pensar en 2 cosas: los menús y el entorno. Ya que he tenido algún problema con GitHub y usar los paquetes de ue4 (que a veces tienen un tamaño demasiado grande), decidí empezar con los menús.
 
-Cuando todo funcione bien, voy a empezar con añadir más partes de la fabrica. Quiero que el mapa sea un pasillo grande, a veces pasando una sala más grande. Así el jugador va abriendo las puertas una por una hasta que llega a la ultima puerta.
+Después tendría que intentar de agregar el paquete del "spruce forest" al GitHub sin problemas, para que no tendría que volver a usar Google Drive. 
 
-A veces hay que haber trampas como objetos un poco escondidos, o pequeñas salas escondidas para que el jugador que no tenga cuidada abra la puerta equivocada.
+#### Estética 
+El "spruce forest" tiene dos tipos de árboles: para el verano y para el invierno. Por eso tenía que decidir si me gustaría que el juego se encuentre en el invierno o en el verano/otoño. Elegí el entorno de invierno porque eso le da un poco más de misterio al castillo y las montañas.
 
-## Produccion
+
+## Producción
 
 **Fri 29 Oct - feature: add initial menu, play and exit options**: Cuando el jugador abre el juego, ve un menu inicial con las opciones para jugar, configurar, o salir. En este commit solo implementé la opcion para jugar y salir.
 
