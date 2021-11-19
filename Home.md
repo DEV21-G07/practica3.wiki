@@ -85,39 +85,36 @@ Ahora ya esta todo en el juego, solo necesitaba algo para necesitar realmente el
 
 ### Mecánica
 **Salud**
-- El jugador tiene 10 vidas 
-- Al tocar un robot, el jugador pierde una vida. Después sigue perdiendo vidas cada 1 segundo.
-- El jugador recupera vida cada 5 segundos.
+- El jugador se muere con un solo golpe o toque de un objeto enemigo.
+- El jugador se muere si no llega suficiente rápido desde el inicio hasta el fin del laberinto.
+- El jugador puede pasar un "checkpoint" para cambiar su ubicación de reaparición.
 
-**Combate**
-- El jugador pierde balas mientras está disparando.
-- Se puede matar a los robots disparándolos 3 veces.
-- Se puede destruir los spawners disparándolos 3/4/5 veces (depende del nivel).
+**Movimientos**
+- El jugador puede soltar y maniobrarse para evitar objetos.
+- El jugador puede soltar más alto si toma una pócima roja.
+- El jugador puede correr más rápido si toma una pócima amarilla.
 
-**Coleccionar**
-- El jugador puede recoger munición caminando sobre el objeto o tocándolo.
-- El jugador puede recoger tarjetas de entrada caminando sobre el objeto o tocándolo.
-- El jugador puede recoger chips caminando sobre el objeto o tocándolo.
-- Se puede abrir puertas si tiene una tarjeta de entrada.
-- Se puede abrir la puerta final si tiene todos los chips.
+**Menús**
+- Al entrar al juego, el jugador se encuentra en el menú inicial.
+- Presionando "esc", el jugador se encuentra en un menú inicial de pausa.
+- Ambos menús iniciales tienen las opciones de salir, o irse a un menú de configuración.
+- El menú de configuración tiene 3 opciones: cambiar la resolución, la calidad de sombras y la calidad de estructuras.
+- Al acabar el juego el jugador ve un menú final, con opciones de jugar otra vez o salir.
 
 ### Dinámica
-- El jugador necesita evitar o matar a los robots para que no se muera. Necesita acumular munición para seguir disparando.
-- Se necesita coleccionar tarjetas de entradas, para superar a la parte actual del mapa y seguir a una otra parte.
-- El jugador se va juntando todos los chips del nivel. Así podrá abrir la ultima puerta y acabar con el juego.
+- El jugador necesita evitar o los objetos enemigos para que no se muera.
+- El jugador necesita hacer sus movimientos (saltos,..) cuidadosamente para pasarlas pruebas y obstáculos del nivel.
+- El jugador tiene que tomar la pócima roja para pasar la prueba de saltos (escalar la muralla hasta llegar adentro).
+- El jugador necesita la pócima amarilla para llegar al fin del laberinto suficiente rápido.
+- El jugador debería llegar al lingote de oro para acabar con el juego.
 
 ### Estética
-- El mundo debería verse como una fabrica real, para que el jugador se siente realmente adentro de una fabrica de robots.
-- El jugador necesita tener miedo de no saber de donde vienen los robots, no debería ser obvio donde está el spawner. Al descubrirlo se sentirá aliviado.
-- Dará susto descubrir un robot fuerte detrás de una esquina, la apariencia de esos robots darán más miedo que los robots normales.
-- En alguna parte el jugador puede abrir la puerta equivocada si va avanzando demasiado rápido, tendrá que volver lo que le da frustración pero también curiosidad por no haber descubierto algo antes.
-- En alguna parte también hay que mirar bien que no se ha perdido un chip que está un poco escondido.  Aquí también tendrá que regresar, para buscarlo. Si ha acabado con todos los spawners se sentirá tranquilo, sin mucho apuro, si no será más miedoso y difícil.
-- El acercarse de los robots al jugador tiene que darle miedo, cuando está perdiendo vidas también habrá un efecto de la vista que se da cuenta de que se va a perder su vida.
+- 
 
 
 
 ## Contenido
-Todas las siguientes partes se encuentra en el wiki:  https://github.com/DEV21-G07/practica2/wiki/Las-pruebas
 ### Los enemigos
 ### Los objetos especiales 
 ### Los niveles
+Hay un nivel, con varias pruebas, que se puede encontrar aqui: https://github.com/DEV21-G07/practica3/wiki/Las-pruebas
