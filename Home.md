@@ -45,9 +45,13 @@ Cambie la repetición (el variable "loop" del Timer) de 1 segundo a menos que 1 
 
 
 #### Un entorno natural - landscape (Nov 4)
-Para darle un poco mas de realidad a las montanas y para no tener que hacerlo todo con la mano, hice que solo hay snow/grass en partes que no tienen demasiada inclinacion (como en el mundo real).
+En la practica 1 ya empece con hacer las montañas con la herramienta de landscape. Pero, no se veían muy realistas y el landscape tenía toda la misma textura. 
 
-Por el momento las montanas se ven un poco fluido, no como montanas deberian verse. Con la herramienta "erosion" pude hacer que se ve un poco mas realista.
+Para mejorar el landscape, empece a hacer mi propio "Landscape Material", usando el tutorial: https://www.youtube.com/watch?v=yCRzOdo4b68, donde vi como hacer los layers del landscape, y como hacer que se ve más aleatorio. He usado texturas que ya había en el contenido de ue4. Para hacer el "grass layer", he mezclado césped con nieve.
+
+Para darle un poco más de realidad a las montañas y para no tener que hacerlo todo con la mano, hice que solo hay nieve/césped en partes que no tienen demasiada inclinación (como en el mundo real). Para esto he usado este tutorial: https://www.youtube.com/watch?v=mP8eHwVEA0o&t=783s. También puse un poco de nieve en las montañas con la mano, porque en algunas partes querría más nieve.
+
+Las montañas aún se veían un poco fluido, no como montañas deberían verse. Con la herramienta "erosion" pude hacer que se ve un poco más realista.
 
 #### Un entorno natural - foliage (Nov 5)
 Anadir el "spruce forest" usando git LFS para ficheros grandes.
