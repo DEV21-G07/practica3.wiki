@@ -43,13 +43,12 @@ En el HUD el jugador puede ver cuanto tiempo le queda de una habilidad. Por eso,
 
 Cambie la repetición (el variable "loop" del Timer) de 1 segundo a menos que 1 segundo para que el ProgressBar va bajándose sin saltos (más fluido), porque así el porcentaje se actualiza en pasos más pequeños.
 
-
 #### Un entorno natural - landscape (Nov 4)
 En la practica 1 ya empece con hacer las montañas con la herramienta de landscape. Pero, no se veían muy realistas y el landscape tenía toda la misma textura. 
 
 Para mejorar el landscape, empece a hacer mi propio "Landscape Material", usando el tutorial: https://www.youtube.com/watch?v=yCRzOdo4b68, donde vi como hacer los layers del landscape, y como hacer que se ve más aleatorio. He usado texturas que ya había en el contenido de ue4. Para hacer el "grass layer", he mezclado césped con nieve.
 
-Para darle un poco más de realidad a las montañas y para no tener que hacerlo todo con la mano, hice que solo hay nieve/césped en partes que no tienen demasiada inclinación (como en el mundo real). Para esto he usado este tutorial: https://www.youtube.com/watch?v=mP8eHwVEA0o&t=783s. También puse un poco de nieve en las montañas con la mano, porque en algunas partes querría más nieve.
+Para darle un poco más de realidad a las montañas y para no tener que hacerlo todo con la mano, hice que solo hay nieve/césped en partes que no tienen demasiada inclinación (como en el mundo real). He usado este tutorial: https://www.youtube.com/watch?v=mP8eHwVEA0o&t=783s. También puse un poco de nieve en las montañas con la mano, porque en algunas partes querría más nieve.
 
 Las montañas aún se veían un poco fluido, no como montañas deberían verse. Con la herramienta "erosion" pude hacer que se ve un poco más realista.
 
@@ -59,17 +58,13 @@ Primero, tuve que añadir el "spruce forest" usando git LFS para ficheros grande
 Al entender foliage, empece a poner árboles de invierno donde tiene sentido. Para hacer el "lighting build" salieron algunos errores, para resolverlos tuve que darle un lightmap menos pesado al los árboles del foliage, y hacer que las luces del juego eran dinámicos.
 
 #### Mejorar la practica 1 (Nov 10 y Nov 16)
-restructure files in folders
+Con el feedback de la practica 1, me di cuenta de que hay algunas cosas para mejorar. 
+1. Le di más estructura a los ficheros y los objetos en el nivel.
+2. En el código de la pócima, querría que la pócima se desaparece y después de unos segundos se aparece de nuevo. El problema aquí era que también tuve que desactivar los colisiones, porque si no el jugador cuando tocaba la pócima, y se quedó ahí, estaba todo el rato consiguiendo los incrementos. Después de usar ue4 más, me di cuenta de que podía solo hacer que la pócima se destruye, y después de un tiempo ponerlo ("spawn") otra vez en el nivel.
+3. Para los bloques de piedra que se mueven, tenía dos clases para uno que empieza a moverse a la derecha, y uno que empieza a la izquierda. Ahora me queda claro que esto es totalmente innecesario, y se puede hacer un objeto y solamente hacer que la dirección inicial es un parámetro. 
+4. Tuve que añadir más comentarios y más estructurados.
+5. En la practica 1 no he personalizado nada, así que ahora personalice un poco más el menú inicial y el castillo.
 
-restructure levelmap assets
-
-potion code
-
-moving obstacle code
-
-comentarios
-
-personalize
 
 #### El menú inicial (Nov 12)
 - zoom out
