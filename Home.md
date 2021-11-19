@@ -75,7 +75,7 @@ El nivel ya se esta viendo muy lindo y muy natural, pero falta ver mas alla en e
 
 Pero eran muchos GB, así que quité todo del paquete que no necesitaba, me quedé con los "backgrounds" de montanas y lagos, y con las plantas y los pedazos de nieve. Ya que ya tenia un rio, he puesto el background con un lago grande detras de eso. Detras de la castillo puse un background de las montanas.
 
-#### Permanent HUD element (Nov 13)
+#### HUD elemento permanente (Nov 13)
 Ahora ya esta todo en el juego, solo necesitaba algo para necesitar realmente el HUD, porque las habilidades mejoradas solo se deberian ver cuando el jugador tiene la habilidad. Para eso, me parecia tener mucho sentido anadir un temporizador en el nivel, para contar cuento tiempo el jugador necesito para llegar al fin. Con eso, el jugador puede intentar de mejorar su tiempo, y hay una parte del HUD que siempre esta visible.
 
 ----
@@ -86,6 +86,7 @@ Ahora ya esta todo en el juego, solo necesitaba algo para necesitar realmente el
 ### Mecánica
 **Salud**
 - El jugador se muere con un solo golpe o toque de un objeto enemigo.
+- Saltando en el agua matará al jugador.
 - El jugador se muere si no llega suficiente rápido desde el inicio hasta el fin del laberinto.
 - El jugador puede pasar un "checkpoint" para cambiar su ubicación de reaparición.
 
@@ -109,12 +110,21 @@ Ahora ya esta todo en el juego, solo necesitaba algo para necesitar realmente el
 - El jugador debería llegar al lingote de oro para acabar con el juego.
 
 ### Estética
-- 
-
-
+- Ahora es muy importante que el juego se ve muy real, usando landscape, foliage y backgrounds, para que el jugador se siento en un mundo que va mas alla.
+- Puse neblina y nieve en el entorno para que se ve un poco mas misterioso.
 
 ## Contenido
+
 ### Los enemigos
-### Los objetos especiales 
+Los enemigos del jugador son objetos. Hay dos tipos:
+- Objetos moviles: Hay rocas en forma de bolas que se caen por la muralla, y despues rodan hacia el agua. El jugador no puede tocarlas o se muere y va al ultimo checkpoint. Tambien hay los cubas de piedras que se mueven de un lado al otro, que pueden matar al jugador y mandarle al ultimo checkpoint.
+- Objetos estaticos: Son objetos que no se mueven pero también pueden matar al jugador, como el agua o las cuerdas adentro del castillo.
+
+Ademas, hay una prueba especial que matara al jugador si no llega en un tiempo predeterminado. Aqui, el tiempo es el enemigo.
+
+### Los powerups
+- Las pocimas rojas: incrementan para unos segundos el altura de saltos del jugador
+- Las pocimas amarillas: incrementan para 30 segundos la velocidad del jugador 
+
 ### Los niveles
 Hay un nivel, con varias pruebas, que se puede encontrar aqui: https://github.com/DEV21-G07/practica3/wiki/Las-pruebas
