@@ -54,19 +54,22 @@ Para darle un poco más de realidad a las montañas y para no tener que hacerlo 
 Las montañas aún se veían un poco fluido, no como montañas deberían verse. Con la herramienta "erosion" pude hacer que se ve un poco más realista.
 
 #### Un entorno natural - foliage (Nov 5)
-Anadir el "spruce forest" usando git LFS para ficheros grandes.
+Primero, tuve que añadir el "spruce forest" usando git LFS para ficheros grandes. Después empece a experimentar un poco con la herramienta de foliage, para ver como podría poner árboles en el entorno.
 
-Empezar a poner los arboles por el tereno. Aqui empeze
-
-add to landscape, add blocking volumes
-
-make lighting dynamic
+Al entender foliage, empece a poner árboles de invierno donde tiene sentido. Para hacer el "lighting build" salieron algunos errores, para resolverlos tuve que darle un lightmap menos pesado al los árboles del foliage, y hacer que las luces del juego eran dinámicos.
 
 #### Mejorar la practica 1 (Nov 10 y Nov 16)
 restructure files in folders
+
 restructure levelmap assets
+
 potion code
+
 moving obstacle code
+
+comentarios
+
+personalize
 
 #### El menú inicial (Nov 12)
 - zoom out
