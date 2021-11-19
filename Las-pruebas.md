@@ -24,6 +24,6 @@ Como ultima prueba, el jugador tendrá que encontrar el lingote dorado para gana
 **Solución:** Segunda puerta, el pasillo a la derecha, segunda puerta, izquierda, derecha
 
 ## El fin
-Cuando el jugador llega a tocar el lingote dorado, ha ganado y se acaba el juego.
+Cuando el jugador llega a tocar el lingote dorado, ha ganado y se acaba el juego. Aquí puede intentar de jugar otra vez para mejorar su tiempo.
 
 
