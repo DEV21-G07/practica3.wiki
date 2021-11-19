@@ -108,10 +108,12 @@ Ahora ya esta todo en el juego, solo necesitaba algo para necesitar realmente el
 - El jugador tiene que tomar la pócima roja para pasar la prueba de saltos (escalar la muralla hasta llegar adentro).
 - El jugador necesita la pócima amarilla para llegar al fin del laberinto suficiente rápido.
 - El jugador debería llegar al lingote de oro para acabar con el juego.
+- El jugador puede intentar de llegar lo mas rapido posible, tiene un temporizador para ver su tiempo.
 
 ### Estética
 - Ahora es muy importante que el juego se ve muy real, usando landscape, foliage y backgrounds, para que el jugador se siento en un mundo que va mas alla.
 - Puse neblina y nieve en el entorno para que se ve un poco mas misterioso.
+- El temporizador en el HUD deberia darle un poco de estres y sentimiento de prisa al jugador.
 
 ## Contenido
 
