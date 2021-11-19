@@ -20,7 +20,7 @@ Para empezar tuve que pensar en 2 cosas: los menús y el entorno. Ya que he teni
 
 Después tendría que intentar de agregar el paquete del "spruce forest" al GitHub sin problemas, para que no tendría que volver a usar Google Drive. 
 
-Ademas, despues del feedback de la practica 1, hay algunas cosas para mejorar, lo que podemos hacer al fin.
+Además, después del feedback de la practica 1, hay algunas cosas para mejorar, lo que podemos hacer al fin.
 
 #### Estética 
 El "spruce forest" tiene dos tipos de árboles: para el verano y para el invierno. Por eso tenía que decidir si me gustaría que el juego se encuentre en el invierno o en el verano/otoño. Elegí el entorno de invierno porque eso le da un poco más de misterio al castillo y las montañas.
@@ -28,20 +28,20 @@ El "spruce forest" tiene dos tipos de árboles: para el verano y para el inviern
 
 ## Producción
 
-#### Los menus (Oct 29) 
+#### Los menús (Oct 29) 
 
-Cuando el jugador abre el juego, ve un menu inicial con las opciones para jugar, configurar, o salir. 
+Cuando el jugador abre el juego, ve un menú inicial con las opciones para jugar, configurar, o salir. 
 
-El menu de pausa es igual al menu inicial. Solo el boton de "jugar" cambiara a "seguir jugando" y habra un texto diciendo que el juego esta pausado.
+El menú de pausa es igual al menú inicial. Solo el botón de "jugar" cambiará a "seguir jugando" y habrá un texto diciendo que el juego está pausado. Para conseguir esto, uso el mismo widget del menú inicial, pero anido "bindings" a los textos que deberían cambiarse o que deberían ser visibles o invisibles.
 
-He empezado con el menu de configuracion, que en este commit solo tiene la opcion de cambiar la resolucion (hay 4 opciones).
+En el menú de configuración, se necesita cambiar la resolución y el nivel gráfico, he decidido de añadir 2 opciones para el nivel gráfico, siguiendo a este tutorial: https://www.youtube.com/watch?v=uLCNedDnWTY
 
-Cuando el jugador obtiene el oro, el juego se acaba y el jugador puede ver un menu que le da la opcion de salir, o jugar otra vez.
+Cuando el jugador obtiene el oro, el juego se acaba y el jugador puede ver un menú que le da la opción de salir, o jugar otra vez.
 
-#### El HUD (Nov 3)
-Este es el empiezo del HUD, en donde el jugador puede ver cuanto tiempo le queda de una habilidad. Por eso, tuve que cambiar el codigo del jugador cuando toca una pocima. En la practica 1, lo hice con un delay. Pero ahora necesito algo que puede actualizar el tiempo que le queda al jugador. Por eso, uso un Timer de UE4, que cada x segundos va actualizando un percentaje, que se necesita para el progress bar. 
+#### El HUD - paso 1 (Nov 3)
+En el HUD el jugador puede ver cuanto tiempo le queda de una habilidad. Por eso, tuve que cambiar el código del jugador cuando toca una pócima. En la practica 1, lo hice con un delay. Pero ahora necesito algo que puede actualizar el tiempo que le queda al jugador. Por eso, uso un Timer de UE4, que cada x segundos va actualizando un porcentaje, que se necesita para el ProgressBar. 
 
-HUD fix: Hay dos "timers", uno para correr y uno para saltar. Aun tuve que implementar lo de correr, y ademas cambie la repeticion de 1 segundo a 0,x segundos para que el progress bar va bajandose sin saltos.
+Cambie la repetición (el variable "loop" del Timer) de 1 segundo a menos que 1 segundo para que el ProgressBar va bajándose sin saltos (más fluido), porque así el porcentaje se actualiza en pasos más pequeños.
 
 
 #### Un entorno natural - landscape (Nov 4)
@@ -58,11 +58,19 @@ add to landscape, add blocking volumes
 
 make lighting dynamic
 
-#### Mejorar la practica 1
+#### Mejorar la practica 1 (Nov 10 y Nov 16)
 restructure files in folders
 restructure levelmap assets
+potion code
+moving obstacle code
 
+#### El menú inicial (Nov 12)
+- zoom out
+- fix mouse input
 
+#### Background y mas foliage (Nov 13)
+
+#### Permanent HUD element (Nov 13)
 
 ----
 
