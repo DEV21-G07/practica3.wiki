@@ -25,7 +25,6 @@ Además, después del feedback de la practica 1, hay algunas cosas para mejorar,
 #### Estética 
 El "spruce forest" tiene dos tipos de árboles: para el verano y para el invierno. Por eso tenía que decidir si me gustaría que el juego se encuentre en el invierno o en el verano/otoño. Elegí el entorno de invierno porque eso le da un poco más de misterio al castillo y las montañas.
 
-
 ## Producción
 
 #### Los menús (Oct 29) 
@@ -67,12 +66,17 @@ Con el feedback de la practica 1, me di cuenta de que hay algunas cosas para mej
 
 
 #### El menú inicial (Nov 12)
-- zoom out
-- fix mouse input
+Después de implementar el menú inicial, aún había algunas cosas que hacer. Cuando entra el jugador en el juego, ya debería tener una vista del entorno y el castillo. Esto se puede hacer cambiando el offset del cámara que sigua al jugador.
+
+Aquí encontré un problema pequeño, la cámara necesita un poco de tiempo para cambiar su posición, no puede pausar el juego demasiado rápido o el offset no estará anadido. Por eso, necesitaba añadir un delay entre mover la camara y pausar el juego. Pero con este delay, el jugador tenia un periode de tiempo donde podia mover el cursor y se cambia la vista. Para resolver esto, al entrar en el juego, le quito imediatamente el control del cursor al jugador, para que no se mueve la cámara cuando se esta poniendo lista para moverse y entrar al menu inicial. Estamos hablando sobre unos milisegundos, no molestaría a un humano.
 
 #### Background y mas foliage (Nov 13)
+El nivel ya se esta viendo muy lindo y muy natural, pero falta ver mas alla en el mundo. Ademas, queria mas tipos de foliage con nieve, porque por ahora solo tenia arboles. Empeze a buscar un paquete de ue4 que tiene estas cosas, y que sea gratis. Lo encontré aqui: https://www.unrealengine.com/marketplace/en-US/product/automotive-winter-scene
+
+Pero eran muchos GB, así que quité todo del paquete que no necesitaba, me quedé con los "backgrounds" de montanas y lagos, y con las plantas y los pedazos de nieve. Ya que ya tenia un rio, he puesto el background con un lago grande detras de eso. Detras de la castillo puse un background de las montanas.
 
 #### Permanent HUD element (Nov 13)
+Ahora ya esta todo en el juego, solo necesitaba algo para necesitar realmente el HUD, porque las habilidades mejoradas solo se deberian ver cuando el jugador tiene la habilidad. Para eso, me parecia tener mucho sentido anadir un temporizador en el nivel, para contar cuento tiempo el jugador necesito para llegar al fin. Con eso, el jugador puede intentar de mejorar su tiempo, y hay una parte del HUD que siempre esta visible.
 
 ----
 
